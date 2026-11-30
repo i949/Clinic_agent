@@ -29,6 +29,10 @@ Clinic_agent/
 │   ├── appointments.csv
 │   ├── billing.csv
 │   └── payments.csv
+├── agent_approaches/
+│   ├── README.md
+│   ├── single_agent/README.md
+│   └── swarm/README.md
 └── docs/
     ├── 01_brainstorming_and_use_case.md
     ├── 02_llm_and_provider.md
@@ -64,6 +68,7 @@ The agent checks availability first. It books only after the exact doctor and ti
 - [Agent workflow](docs/04_agent_workflow.md)
 - [System prompt](docs/05_system_prompt.md)
 - [LlamaIndex implementation](docs/06_llamaindex_implementation.md)
+- [Agent architecture approaches](agent_approaches/README.md)
 
 ## LlamaIndex implementation
 
